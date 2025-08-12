@@ -1,0 +1,66 @@
+/*style sheet started*/
+body {
+    background-color: #948172ff;
+}
+
+nav {
+    margin: 30px;
+    padding: 15px;
+}
+
+nav {
+    text-align: center;
+
+}
+
+nav ul {
+    text-align: right;
+    background-color: #704141;
+    padding: 10px;
+}
+
+nav ul li {
+    display: inline;
+    padding: 0;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #cecac9;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+header {
+    text-align: center;
+    color: #704141;
+    font-family: monospace;
+    margin: 2cm;
+}
+
+.coffee-katha {
+    color: #6E2514;
+    font-family: monospace;
+    font-size: 2.5em;
+    margin-top: 20px;
+    font-size: 40px;
+    text-align: center;
+}
+
+.newsletter {
+    background-color: #3c211a;
+    color: #fff;
+    text-align: left;
+    margin: 30px auto 0 auto;
+    border-radius: 12px;
+    font-family: "Georgia", serif;
+    font-size: 20px;
+    max-width: 480px;
+    paddint: 36px 36px 18px 36px;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
